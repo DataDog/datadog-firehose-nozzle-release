@@ -3,9 +3,6 @@
 ## 90 / 2026-12-21
 
 * [Added] Upgrade nozzle to 3.0.0. Read more about it [here](https://github.com/DataDog/datadog-firehose-nozzle/releases/tag/3.0.0).
-* [Changed] Release 89. See [#148](https://github.com/DataDog/datadog-firehose-nozzle-release/pull/148).
-* [Changed] Add BOSH tags config to nozzle job spec and ERB template. See [#146](https://github.com/DataDog/datadog-firehose-nozzle-release/pull/146).
-* [Changed] Fix `nozzle.num_workers` property name. See [#142](https://github.com/DataDog/datadog-firehose-nozzle-release/pull/142).
 
 ## 89 / 2026-09-30
 
