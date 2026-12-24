@@ -1,5 +1,9 @@
 # Changelog
 
+## 90 / 2026-12-21
+
+* [Added] Upgrade nozzle to 3.0.0. Read more about it [here](https://github.com/DataDog/datadog-firehose-nozzle/releases/tag/3.0.0).
+
 ## 89 / 2026-09-30
 
 * [Added] Upgrade nozzle to 2.10.0. Read more about it [here](https://github.com/DataDog/datadog-firehose-nozzle/releases/tag/2.10.0).
