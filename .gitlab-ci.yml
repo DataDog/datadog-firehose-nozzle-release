@@ -24,9 +24,11 @@ datadog-firehose-nozzle-release:
   tags: ['arch:amd64']
   when: manual
   script:
-    - 'curl -o go1.24.2.linux-amd64.tar.gz https://golang.org/dl/go1.24.2.linux-amd64.tar.gz -L'
-    - 'tar -xzf go1.24.2.linux-amd64.tar.gz'
-    - 'export PATH=$PATH:$(pwd)/go/bin'
+    # Must satisfy the nozzle's go.mod, otherwise Go auto-downloads a newer toolchain.
+    - 'curl -o go1.26.12.linux-amd64.tar.gz https://golang.org/dl/go1.26.12.linux-amd64.tar.gz -L'
+    - 'tar -xzf go1.26.12.linux-amd64.tar.gz'
+    # Prepend so this Go wins over any Go already on the image's PATH.
+    - 'export PATH=$(pwd)/go/bin:$PATH'
     - 'export GOROOT=$(pwd)/go'
     - set +x
     - ./scripts/publish.sh
