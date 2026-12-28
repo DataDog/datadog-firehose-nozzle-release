@@ -1,0 +1,27 @@
+name: datadog-firehose-nozzle
+version: "90"
+commit_hash: c309f5c
+uncommitted_changes: false
+jobs:
+- name: datadog-firehose-nozzle
+  version: bc5276238f3c051462b1953842b4c668cdd3a3bd86c9b08849165956dfeea856
+  fingerprint: bc5276238f3c051462b1953842b4c668cdd3a3bd86c9b08849165956dfeea856
+  sha1: sha256:f0b7d0c4d2d1f93a9a869f8d85d31a9bd37a1e5c83637c2b059ca9cc5abfc8b3
+  packages:
+  - datadog-firehose-nozzle
+packages:
+- name: datadog-firehose-nozzle
+  version: 49c1ebd1bcf71f1d85140d665215523425356dfdbbee8c4bbeb128076d105b3e
+  fingerprint: 49c1ebd1bcf71f1d85140d665215523425356dfdbbee8c4bbeb128076d105b3e
+  sha1: sha256:9d8d5b1fb652dfff17ddadf08b04c30ccabff599e0b662fc78649a56a5b32505
+  dependencies:
+  - golang1.26.12
+- name: golang1.26.12
+  version: 33bfc6b2b66eb7a219d812d38b4d5c70b099f845df0a7fdd9794ffb849d733cc
+  fingerprint: 33bfc6b2b66eb7a219d812d38b4d5c70b099f845df0a7fdd9794ffb849d733cc
+  sha1: sha256:7c5aad77ae23e4b4a276b0e7b1d09447682fc650d756b4b151da47ee2bd311ea
+  dependencies: []
+license:
+  version: df2939aa43cc73898e0bde2f45d1c92b289b5b26be73a25f57fb8b90261529a1
+  fingerprint: df2939aa43cc73898e0bde2f45d1c92b289b5b26be73a25f57fb8b90261529a1
+  sha1: sha256:de1632d8106bb029d7360e145360b4e4f6cb352b87267272cc387feeb6c67b3c
